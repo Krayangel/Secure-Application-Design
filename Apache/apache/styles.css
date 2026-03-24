@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+.card {
+    width: min(560px, 92%);
+    margin: 40px auto;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.box {
+    margin-bottom: 18px;
+    padding: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.1rem;
+}
+
+form {
+    display: grid;
+    gap: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+button {
+    margin-top: 6px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #0f766e;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #115e59;
+}
+
+.message {
+    min-height: 24px;
+    margin: 0;
+    font-weight: 600;
+}
+
+.success {
+    color: #166534;
+}
+
+.error {
+    color: #b91c1c;
+}
